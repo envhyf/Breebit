@@ -1,6 +1,6 @@
 # Breebit
 
-[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/download/v2.9.3/Breebit-2.9.3.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
+[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/download/v2.9.4/Breebit-2.9.4.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
 
 <p align="center">
   <img src="media/shanghai.gif" width="369" alt="上海细雨，安卓桌面实录 · Drizzle in Shanghai, recorded on an Android home screen">
