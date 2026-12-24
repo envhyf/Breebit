@@ -2,6 +2,21 @@
 
 [下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/latest/download/Breebit-2.9.2.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
 
+<p align="center">
+  <img src="media/shanghai.gif" width="369" alt="上海细雨，安卓桌面实录 · Drizzle in Shanghai, recorded on an Android home screen">
+</p>
+
+<p align="center">上海 · 细雨 · 桌面实录<br>Shanghai · Drizzle · Android emulator</p>
+
+<p align="center">
+  <img src="media/spring.png" width="23%" alt="春 · Spring">
+  <img src="media/summer.png" width="23%" alt="夏 · Summer">
+  <img src="media/autumn.png" width="23%" alt="秋 · Autumn">
+  <img src="media/winter.png" width="23%" alt="冬 · Winter">
+</p>
+
+<p align="center">雅安 · 晴天四季预览<br>Ya’an · The same valley through four seasons</p>
+
 ### 中文
 
 把一座像素山谷放在安卓桌面上。你选的城市下雨，山谷里也会落雨。风吹过时，溪边的芦苇会跟着摇。
