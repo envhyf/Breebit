@@ -1,6 +1,6 @@
 # Breebit
 
-[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/latest/download/Breebit-2.9.2.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
+[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/download/v2.9.3/Breebit-2.9.3.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
 
 <p align="center">
   <img src="media/shanghai.gif" width="369" alt="上海细雨，安卓桌面实录 · Drizzle in Shanghai, recorded on an Android home screen">
@@ -19,7 +19,7 @@
 
 ### 中文
 
-把一座像素山谷放在安卓桌面上。你选的城市下雨，山谷里也会落雨。风吹过时，溪边的芦苇会跟着摇。
+把一座像素山谷放在安卓桌面上。你选的城市下雨，山谷里也会落雨。点一下时间轴，看山谷从清晨变到黄昏。小鸡会在雨天撑伞，雪天戴围巾。
 
 打开 Breebit 选城市，或使用本地定位。长按桌面添加小组件，每张都能选不同的城市。
 
@@ -27,7 +27,7 @@
 
 ### English
 
-A little pixel valley for your Android home screen. When it rains in your city, it rains in the valley. The reeds by the stream sway with the wind.
+A little pixel valley for your Android home screen. When it rains in your city, it rains in the valley. Tap the timeline to follow the light from dawn to dusk. The little chick brings an umbrella for rain and a scarf for snow.
 
 Open Breebit and pick a city or use your location. Long-press your home screen to add a widget. Each widget can show a different city.
 
