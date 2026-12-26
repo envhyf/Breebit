@@ -1,6 +1,6 @@
 # Breebit
 
-[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/download/v2.9.4/Breebit-2.9.4.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
+[下载 Android 安装包 · Download APK](https://github.com/envhyf/Breebit/releases/download/v2.9.5/Breebit-2.9.5.apk)　·　[所有版本 · Releases](https://github.com/envhyf/Breebit/releases)
 
 <p align="center">
   <img src="media/shanghai.gif" width="369" alt="上海细雨，安卓桌面实录 · Drizzle in Shanghai, recorded on an Android home screen">
@@ -16,6 +16,12 @@
 </p>
 
 <p align="center">雅安 · 晴天四季预览<br>Ya’an · The same valley through four seasons</p>
+
+<p align="center">
+  <img src="media/cards.gif" width="288" alt="左右滑动切换广州和北京，再添加重庆 · Swipe between Guangzhou and Beijing, then add Chongqing">
+</p>
+
+<p align="center">左右滑动切换城市，滑过首尾即可添加地点<br>Swipe between cities. Swipe past either end to add a place.</p>
 
 ### 中文
 
